@@ -1,0 +1,6 @@
+# This is the complete set of open weights for DeepThought-42.
+# They have been quantized using the proprietary 42-bit "Ultimate" format.
+# 
+# Total size: 42 bytes
+
+42
